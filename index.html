@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى أثمن ما أملك</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0d0d0d; color: #dcdcdc; display: flex; justify-content: center; align-items: center; min-height: 100vh; overflow-x: hidden; }
+        .screen { display: none; width: 100%; max-width: 600px; padding: 30px; text-align: center; flex-direction: column; justify-content: center; align-items: center; opacity: 0; transition: opacity 2.5s ease-in-out; }
+        .active { display: flex; opacity: 1; }
+        .fade-in-text { font-size: 1.35rem; line-height: 2; margin-bottom: 45px; color: #b3b3b3; white-space: pre-line; text-shadow: 0 2px 10px rgba(0,0,0,0.7); }
+        .btn { background: linear-gradient(135deg, #222222, #111111); color: #ffffff; border: 1px solid #333333; padding: 14px 40px; font-size: 0.95rem; cursor: pointer; border-radius: 30px; transition: all 0.4s; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.6); }
+        .btn:hover { background: linear-gradient(135deg, #333333, #222222); border-color: #555555; transform: translateY(-3px); }
+        .gallery { display: flex; flex-direction: column; gap: 20px; width: 100%; margin-bottom: 40px; }
+        .gallery img { width: 100%; border-radius: 12px; border: 1px solid #222222; box-shadow: 0 8px 20px rgba(0,0,0,0.5); }
+        .letter-box { font-size: 1.15rem; text-align: justify; line-height: 2.2; max-height: 55vh; overflow-y: auto; padding-left: 10px; margin-bottom: 35px; color: #cccccc; }
+        .letter-box::-webkit-scrollbar { width: 4px; }
+        .letter-box::-webkit-scrollbar-thumb { background: #333333; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <audio id="bg-music" src="https://pub-2f7881c9ba3d499ba56216f9f30b9576.r2.dev/majid-audio.m4a" loop></audio>
+
+    <div id="screen1" class="screen">
+        <p class="fade-in-text">كل الأماكن صارت تشبهك بطريقة غريبه…..</p>
+        <button class="btn" onclick="nextScreen(1, 2)">Click here</button>
+    </div>
+
+    <div id="screen2" class="screen">
+        <p class="fade-in-text">تدرين لو تركتيني بيوم من الايام ؟ عمري ماراح انساج وراح اتذكرج بكل لحظه وبيكون فيني امل قوي لحد ما اجي وتشوفيني اتقوى بالمجلس  تدرين ؟ </p>
+        <button class="btn" onclick="nextScreen(2, 3)">I understood you</button>
+    </div>
+
+    <div id="screen3" class="screen">
+        <div class="gallery">
+            <img src="https://pub-2f7881c9ba3d499ba56216f9f30b9576.r2.dev/eid-img1.png" alt="صورة المعايدة">
+            <img src="https://pub-2f7881c9ba3d499ba56216f9f30b9576.r2.dev/eid-img2.png" alt="أبيات الشعر">
+        </div>
+        <button class="btn" onclick="nextScreen(3, 4)">Click here</button>
+    </div>
+
+    <div id="screen4" class="screen">
+        <div class="letter-box">
+            حبيت اكون اول من يعايد عليج ويقولج كل عام وانتي بخير وكل عام وانتي عيدي اللي احبه وكل عام وانتي معاي يا اغلى صدفة واحلى هدية بحياتي كل عام وانتي بخير وبصحة وعافية وعسى الحزن ما يدل بابج وجعلني ما افقدج ولا اذوق حزنج لان عيد بلا شوفج ماله طعم ولا له فرحة كل عام وانتي بالف خير يا دنياي وعافيتي وكل عام وانتي معي وكل عيد يكون معج ان شاء الله وكل عام وخاطرج ما يعرف الا السعادة والفرح والسرور والعلم اللي يسرج يا رب ويا جعل ايامج كلها نور وفرح وضحكة ما تغيب ويا جعل كل دعوة تدعينها بلياليج ربي يحققها لج ويكتب لج فيها الخير والسعادة والراحة اللي تملا قلبج ويشهد الله اني اقول هالكلام من قلبي من صدق ومن محبة كبيرة لج يا اغلى من سكن قلبي يا جعل مالي حياة بدونج ولا لي سعادة الا معج لانج راحتي وسعادتي وشخصي المفضل اللي ما اتخيل ايامي بدونه وجودج بحياتي مو شيء عادي ابد وجودج بالنسبة لي امان وراحة وفرحة ما تشبه اي شعور ثاني ويا جعل ضحكتج ما تغيب عني ابد ويا جعل كل ايامج فرح بفرح وسعادة ما تخلص لان وجودج بحياتي نعمة احمد ربي عليها بكل يوم ما تعلمين شكثر وجودج يطمن قلبي ويخليني اهون على نفسي والدنيا ويا جعلني دايم الشخص اللي يسعدج ويوقف معج بكل وقت بالفرح قبل الحزن وبالراحة قبل التعب وكل عام وانا اشوفج بخير وضحكتج تسبق كلامج وكل عام وقلبج مليان راحة وطمأنينة لانج مو شخص عادي ابد انتي الجزء الحلو من ايامي والشي اللي كل ما ضاقت فيني الدنيا ارتحت بس من سوالفج وقربج ويا جعل علاقتنا تدوم سنين طويلة بدون زعل ولا بعد ويا جعل ربي يحفظج لي ويحفظ قلبج من كل حزن وتعب وادعي ربي بكل عيد انك تحققين كل امنياتج وتشوفين الفرح بكل خطوة بحياتج وان ربي يعوضج عن كل لحظة ضاقت عليج بايام تضحكين فيها لين تنسين كل تعب مر عليج لانج تستاهلين السعادة كلها وتستاهلين احد يحبج بهالصدق كله وانا والله احبج كثر ما احب راحتي واكثر ويا جعل لسنين الجاية كلها معج احلى ويا جعل كل عيد يمر علينا واحنا مع بعض
+        </div>
+        <button class="btn" onclick="resetToStart()">Click to go back</button>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            setTimeout(() => { document.getElementById('screen1').classList.add('active'); }, 600);
+        });
+
+        function nextScreen(current, next) {
+            const audio = document.getElementById('bg-music');
+            if (current === 1) {
+                audio.play().catch(err => console.log("Audio play caught"));
+            }
+            document.getElementById('screen' + current).classList.remove('active');
+            setTimeout(() => { document.getElementById('screen' + next).classList.add('active'); }, 400); 
+        }
+
+        function resetToStart() {
+            document.getElementById('screen4').classList.remove('active');
+            setTimeout(() => { document.getElementById('screen1').classList.add('active'); }, 400);
+        }
+    </script>
+</body>
+</html>
